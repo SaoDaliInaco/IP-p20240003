@@ -5,8 +5,8 @@ The week 6 API, moving its data from memory into PostgreSQL.
 Requires Node 24 LTS (npm 11) and PostgreSQL (Docker is the easy way).
 
 ```bash
-cp .env.example .env         # then edit DATABASE_URL if needed
-docker compose up -d         # PostgreSQL on localhost:5432 (skip if you run it yourself)
+cp .env.example .env         
+docker compose up -d         
 npm install
 ```
 
@@ -24,4 +24,3 @@ npm run test:e2e             # 17 HTTP tests against the campus_events_test data
 npx prisma studio            # browse the data in the browser
 ```
 
-You are done when `npm run test:e2e` passes and `npm run build` shows no errors.
